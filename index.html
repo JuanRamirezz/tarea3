@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño Responsivo con Animales</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px;
+            background-color: #f2f2f2;   
+        }
+        .container {
+            display: grid;
+            gap: 10px;
+            grid-template-columns: repeat(3,1fr);
+            grid-template-areas: 
+                "A A A"
+                "B F E"
+                "C D E";
+        }
+        .A { grid-area: A; background-color: orange; color: white; }
+        .B { grid-area: B; background-color: #4db8ff; color: white; }
+        .C { grid-area: C; background-color: #4CAF50; color: white; }
+        .D { grid-area: D; background-color: #808080; color: white; }
+        .E { grid-area: E; background-color: pink; color: black; }
+        .F { grid-area: F; background-color: #ddd; color: black; }
+
+        .container div {
+            border: 2px solid #000;
+            text-align: center;
+            font-size: 24px;
+            padding: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr 1fr;
+                grid-template-areas: 
+                    "A A"
+                    "B F"
+                    "C D"
+                    "E E";
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="A">Tigre 🐅</div>
+        <div class="B">Delfín 🐬</div>
+        <div class="C">Rana 🐸</div>
+        <div class="D">Lobo 🐺</div>
+        <div class="E">Flamenco 🦩</div>   
+        <div class="F">Panda 🐼</div>      
+    </div>
+</body>
+</html>
